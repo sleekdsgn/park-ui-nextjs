@@ -4,7 +4,7 @@ import { Button } from '@/components/ui'
 export default function Home() {
   return (
     <Container py="8">
-      <Button>Park UI</Button>
+      <Button colorPalette="amber">Park UI</Button>
     </Container>
   )
 }
